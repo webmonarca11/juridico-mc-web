@@ -8,33 +8,31 @@ function OwlLogo({ className = "" }: { className?: string }) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 40 48"
+      viewBox="0 0 64 40"
       className={className}
       aria-label="Logotipo búho Jurídico MC y Asociados"
       role="img"
-      fill="none"
-      stroke="currentColor"
-      strokeLinecap="round"
-      strokeLinejoin="round"
+      fill="currentColor"
     >
-      {/* Ear tufts */}
-      <path d="M13 12 L11 6 L16 11" strokeWidth="1.8" />
-      <path d="M27 12 L29 6 L24 11" strokeWidth="1.8" />
-      {/* Head */}
-      <circle cx="20" cy="18" r="9" strokeWidth="1.8" />
-      {/* Left eye ring + pupil */}
-      <circle cx="16" cy="17" r="3.2" strokeWidth="1.6" />
-      <circle cx="16" cy="17" r="1.2" fill="currentColor" stroke="none" />
-      {/* Right eye ring + pupil */}
-      <circle cx="24" cy="17" r="3.2" strokeWidth="1.6" />
-      <circle cx="24" cy="17" r="1.2" fill="currentColor" stroke="none" />
+      {/* Left wing — spread flat */}
+      <polygon points="32,22 2,10 8,22 2,30 32,26" opacity="0.85" />
+      {/* Right wing — spread flat */}
+      <polygon points="32,22 62,10 56,22 62,30 32,26" opacity="0.85" />
+      {/* Body / torso — angular diamond */}
+      <polygon points="32,14 38,24 32,34 26,24" />
+      {/* Left eye */}
+      <polygon points="27,20 30,17 33,20 30,23" fill="#0a0a0a" />
+      <circle cx="30" cy="20" r="1.2" fill="currentColor" opacity="0.5" />
+      {/* Right eye */}
+      <polygon points="31,20 34,17 37,20 34,23" fill="#0a0a0a" />
+      <circle cx="34" cy="20" r="1.2" fill="currentColor" opacity="0.5" />
       {/* Beak */}
-      <path d="M18.5 21 L20 23.5 L21.5 21" strokeWidth="1.6" />
-      {/* Body */}
-      <path d="M11 27 Q8 34 11 42 Q16 46 20 46 Q24 46 29 42 Q32 34 29 27 Q24 24 20 24 Q16 24 11 27 Z" strokeWidth="1.8" />
-      {/* Wing lines */}
-      <path d="M11 31 Q8 30 7 34" strokeWidth="1.4" opacity="0.7" />
-      <path d="M29 31 Q32 30 33 34" strokeWidth="1.4" opacity="0.7" />
+      <polygon points="30.5,22 32,25 33.5,22" fill="#0a0a0a" opacity="0.7" />
+      {/* Ear tufts */}
+      <polygon points="28,14 26,8 30,13" />
+      <polygon points="36,14 38,8 34,13" />
+      {/* Tail feathers */}
+      <polygon points="29,34 32,39 35,34" opacity="0.7" />
     </svg>
   );
 }
