@@ -321,10 +321,17 @@ export default function Home() {
               target="_blank" 
               rel="noopener noreferrer"
               aria-label="Síguenos en Facebook"
-              className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors p-4"
+              className="group"
             >
-              <FaFacebook className="w-6 h-6" />
-              <span className="font-medium tracking-wide">Síguenos en Facebook</span>
+              <div className="flex items-center gap-4 bg-background border border-primary/30 p-4 pr-8 rounded-full hover:border-primary transition-all shadow-[0_0_15px_rgba(201,168,76,0.1)] hover:shadow-[0_0_25px_rgba(201,168,76,0.2)]">
+                <div className="bg-[#1877F2] text-white p-4 rounded-full group-hover:scale-110 transition-transform">
+                  <FaFacebook className="w-6 h-6" />
+                </div>
+                <div className="text-left">
+                  <p className="text-xs text-muted-foreground uppercase tracking-wider mb-1">Síguenos en</p>
+                  <p className="text-lg font-medium">Facebook</p>
+                </div>
+              </div>
             </a>
           </div>
         </div>
