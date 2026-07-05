@@ -14,12 +14,16 @@ function OwlLogo({ className = "" }: { className?: string }) {
       role="img"
       fill="currentColor"
     >
-      {/* Left ear tuft — small */}
-      <polygon points="14,10 11,3 18,9" />
-      {/* Right ear tuft — small */}
-      <polygon points="30,10 33,3 26,9" />
-      {/* Full body: head + body + tail merged into one shape, no gaps */}
-      <polygon points="22,5 29,8 36,15 36,23 37,33 35,44 28,53 26,57 22,63 18,57 16,53 9,44 7,33 8,23 8,15 15,8" />
+      {/* Left ear tuft — small, tight */}
+      <polygon points="14,10 12,3 18,9" />
+      {/* Right ear tuft — small, tight */}
+      <polygon points="30,10 32,3 26,9" />
+      {/* Head — domed: peak at top center, sides arc out, no flat top */}
+      <polygon points="22,5 15,8 8,15 8,23 12,28 32,28 36,23 36,15 29,8" />
+      {/* Body — shield, seamlessly connected */}
+      <polygon points="12,27 7,35 9,45 16,53 22,56 28,53 35,45 37,35 32,27" />
+      {/* Tail */}
+      <polygon points="18,56 22,62 26,56" />
     </svg>
   );
 }
