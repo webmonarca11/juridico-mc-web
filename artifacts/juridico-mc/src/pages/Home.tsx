@@ -8,34 +8,36 @@ function OwlLogo({ className = "" }: { className?: string }) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 56 62"
+      viewBox="0 0 40 58"
       className={className}
       aria-label="Logotipo búho Jurídico MC y Asociados"
       role="img"
       fill="none"
       stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
+      strokeWidth="1.8"
+      strokeLinecap="square"
+      strokeLinejoin="miter"
     >
       {/* Left ear tuft */}
-      <polyline points="21,14 16,3 24,13" />
+      <polyline points="14,12 11,4 17,11" />
       {/* Right ear tuft */}
-      <polyline points="35,14 40,3 32,13" />
-      {/* Head */}
-      <ellipse cx="28" cy="22" rx="11" ry="10" />
-      {/* Left eye */}
-      <circle cx="23" cy="21" r="3" />
-      {/* Right eye */}
-      <circle cx="33" cy="21" r="3" />
+      <polyline points="26,12 29,4 23,11" />
+      {/* Head — angular hexagon, no curves */}
+      <polygon points="12,12 10,18 13,23 27,23 30,18 28,12" />
+      {/* Left eye — diamond */}
+      <polygon points="15,15 17,13 19,15 17,17" />
+      {/* Right eye — diamond */}
+      <polygon points="21,15 23,13 25,15 23,17" />
       {/* Beak */}
-      <polyline points="26.5,25.5 28,28.5 29.5,25.5" />
-      {/* Body */}
-      <path d="M17,32 Q14,38 16,46 Q20,54 28,54 Q36,54 40,46 Q42,38 39,32 Q34,28 28,28 Q22,28 17,32 Z" />
-      {/* Left wing */}
-      <path d="M17,35 Q10,30 6,34 Q9,40 17,42" />
-      {/* Right wing */}
-      <path d="M39,35 Q46,30 50,34 Q47,40 39,42" />
+      <polyline points="19,20 20,23 21,20" />
+      {/* Body with wings folded — shield/coat-of-arms shape */}
+      <polygon points="10,22 6,30 8,40 14,48 20,51 26,48 32,40 34,30 30,22" />
+      {/* Inner wing fold line left */}
+      <polyline points="10,28 14,26 13,40" />
+      {/* Inner wing fold line right */}
+      <polyline points="30,28 26,26 27,40" />
+      {/* Tail */}
+      <polygon points="16,51 20,57 24,51" />
     </svg>
   );
 }
