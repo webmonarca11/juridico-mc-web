@@ -8,32 +8,34 @@ function OwlLogo({ className = "" }: { className?: string }) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 56 60"
+      viewBox="0 0 56 62"
       className={className}
       aria-label="Logotipo búho Jurídico MC y Asociados"
       role="img"
-      fill="currentColor"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
     >
       {/* Left ear tuft */}
-      <polygon points="20,17 15,4 23,15" />
+      <polyline points="21,14 16,3 24,13" />
       {/* Right ear tuft */}
-      <polygon points="36,17 41,4 33,15" />
+      <polyline points="35,14 40,3 32,13" />
       {/* Head */}
       <ellipse cx="28" cy="22" rx="11" ry="10" />
-      {/* Body */}
-      <ellipse cx="28" cy="41" rx="9" ry="12" />
-      {/* Left wing — semi-open, angled down */}
-      <polygon points="20,33 6,24 8,35 20,40" />
-      {/* Right wing — semi-open, angled down */}
-      <polygon points="36,33 50,24 48,35 36,40" />
-      {/* Tail */}
-      <polygon points="23,52 28,58 33,52" />
-      {/* Left eye — dark cutout */}
-      <circle cx="23" cy="21" r="3.2" fill="#0a0a0a" />
-      {/* Right eye — dark cutout */}
-      <circle cx="33" cy="21" r="3.2" fill="#0a0a0a" />
+      {/* Left eye */}
+      <circle cx="23" cy="21" r="3" />
+      {/* Right eye */}
+      <circle cx="33" cy="21" r="3" />
       {/* Beak */}
-      <polygon points="26.5,26 28,29.5 29.5,26" fill="#0a0a0a" />
+      <polyline points="26.5,25.5 28,28.5 29.5,25.5" />
+      {/* Body */}
+      <path d="M17,32 Q14,38 16,46 Q20,54 28,54 Q36,54 40,46 Q42,38 39,32 Q34,28 28,28 Q22,28 17,32 Z" />
+      {/* Left wing */}
+      <path d="M17,35 Q10,30 6,34 Q9,40 17,42" />
+      {/* Right wing */}
+      <path d="M39,35 Q46,30 50,34 Q47,40 39,42" />
     </svg>
   );
 }
