@@ -1,0 +1,5 @@
+{
+  "buildCommand": "pnpm run build:web",
+  "outputDirectory": "artifacts/juridico-mc/dist",
+  "framework": "vite"
+}
