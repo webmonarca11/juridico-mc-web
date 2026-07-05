@@ -8,31 +8,32 @@ function OwlLogo({ className = "" }: { className?: string }) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 64 40"
+      viewBox="0 0 56 60"
       className={className}
       aria-label="Logotipo búho Jurídico MC y Asociados"
       role="img"
       fill="currentColor"
     >
-      {/* Left wing — spread flat */}
-      <polygon points="32,22 2,10 8,22 2,30 32,26" opacity="0.85" />
-      {/* Right wing — spread flat */}
-      <polygon points="32,22 62,10 56,22 62,30 32,26" opacity="0.85" />
-      {/* Body / torso — angular diamond */}
-      <polygon points="32,14 38,24 32,34 26,24" />
-      {/* Left eye */}
-      <polygon points="27,20 30,17 33,20 30,23" fill="#0a0a0a" />
-      <circle cx="30" cy="20" r="1.2" fill="currentColor" opacity="0.5" />
-      {/* Right eye */}
-      <polygon points="31,20 34,17 37,20 34,23" fill="#0a0a0a" />
-      <circle cx="34" cy="20" r="1.2" fill="currentColor" opacity="0.5" />
+      {/* Left ear tuft */}
+      <polygon points="20,17 15,4 23,15" />
+      {/* Right ear tuft */}
+      <polygon points="36,17 41,4 33,15" />
+      {/* Head */}
+      <ellipse cx="28" cy="22" rx="11" ry="10" />
+      {/* Body */}
+      <ellipse cx="28" cy="41" rx="9" ry="12" />
+      {/* Left wing — semi-open, angled down */}
+      <polygon points="20,33 6,24 8,35 20,40" />
+      {/* Right wing — semi-open, angled down */}
+      <polygon points="36,33 50,24 48,35 36,40" />
+      {/* Tail */}
+      <polygon points="23,52 28,58 33,52" />
+      {/* Left eye — dark cutout */}
+      <circle cx="23" cy="21" r="3.2" fill="#0a0a0a" />
+      {/* Right eye — dark cutout */}
+      <circle cx="33" cy="21" r="3.2" fill="#0a0a0a" />
       {/* Beak */}
-      <polygon points="30.5,22 32,25 33.5,22" fill="#0a0a0a" opacity="0.7" />
-      {/* Ear tufts */}
-      <polygon points="28,14 26,8 30,13" />
-      <polygon points="36,14 38,8 34,13" />
-      {/* Tail feathers */}
-      <polygon points="29,34 32,39 35,34" opacity="0.7" />
+      <polygon points="26.5,26 28,29.5 29.5,26" fill="#0a0a0a" />
     </svg>
   );
 }
