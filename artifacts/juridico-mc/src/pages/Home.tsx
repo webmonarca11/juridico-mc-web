@@ -8,43 +8,33 @@ function OwlLogo({ className = "" }: { className?: string }) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 64 64"
+      viewBox="0 0 40 48"
       className={className}
       aria-label="Logotipo búho Jurídico MC y Asociados"
       role="img"
-      fill="currentColor"
+      fill="none"
+      stroke="currentColor"
+      strokeLinecap="round"
+      strokeLinejoin="round"
     >
-      {/* Body */}
-      <ellipse cx="32" cy="40" rx="16" ry="18" opacity="0.15" />
-      {/* Wings */}
-      <path d="M16 38 C8 34 6 44 12 48 C16 50 20 46 20 42 Z" />
-      <path d="M48 38 C56 34 58 44 52 48 C48 50 44 46 44 42 Z" />
-      {/* Body feathers */}
-      <ellipse cx="32" cy="42" rx="13" ry="15" />
-      {/* Chest pattern */}
-      <ellipse cx="32" cy="46" rx="7" ry="9" opacity="0.35" fill="none" stroke="currentColor" strokeWidth="1" />
-      {/* Head */}
-      <ellipse cx="32" cy="24" rx="12" ry="11" />
       {/* Ear tufts */}
-      <path d="M22 14 L19 7 L24 13 Z" />
-      <path d="M42 14 L45 7 L40 13 Z" />
-      {/* Face disk */}
-      <ellipse cx="32" cy="25" rx="9" ry="8" opacity="0.2" fill="none" stroke="currentColor" strokeWidth="1.2" />
-      {/* Left eye */}
-      <circle cx="26" cy="23" r="4.5" fill="#0a0a0a" />
-      <circle cx="26" cy="23" r="3" fill="currentColor" opacity="0.9" />
-      <circle cx="25" cy="22" r="1" fill="#0a0a0a" />
-      <circle cx="27.5" cy="21.5" r="0.6" fill="white" opacity="0.7" />
-      {/* Right eye */}
-      <circle cx="38" cy="23" r="4.5" fill="#0a0a0a" />
-      <circle cx="38" cy="23" r="3" fill="currentColor" opacity="0.9" />
-      <circle cx="37" cy="22" r="1" fill="#0a0a0a" />
-      <circle cx="39.5" cy="21.5" r="0.6" fill="white" opacity="0.7" />
+      <path d="M13 12 L11 6 L16 11" strokeWidth="1.8" />
+      <path d="M27 12 L29 6 L24 11" strokeWidth="1.8" />
+      {/* Head */}
+      <circle cx="20" cy="18" r="9" strokeWidth="1.8" />
+      {/* Left eye ring + pupil */}
+      <circle cx="16" cy="17" r="3.2" strokeWidth="1.6" />
+      <circle cx="16" cy="17" r="1.2" fill="currentColor" stroke="none" />
+      {/* Right eye ring + pupil */}
+      <circle cx="24" cy="17" r="3.2" strokeWidth="1.6" />
+      <circle cx="24" cy="17" r="1.2" fill="currentColor" stroke="none" />
       {/* Beak */}
-      <path d="M30 27 L32 31 L34 27 Q32 25 30 27 Z" fill="#0a0a0a" opacity="0.8" />
-      {/* Talons */}
-      <path d="M24 56 L22 60 M26 57 L25 61 M28 57 L28 61" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" fill="none" />
-      <path d="M40 56 L42 60 M38 57 L39 61 M36 57 L36 61" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" fill="none" />
+      <path d="M18.5 21 L20 23.5 L21.5 21" strokeWidth="1.6" />
+      {/* Body */}
+      <path d="M11 27 Q8 34 11 42 Q16 46 20 46 Q24 46 29 42 Q32 34 29 27 Q24 24 20 24 Q16 24 11 27 Z" strokeWidth="1.8" />
+      {/* Wing lines */}
+      <path d="M11 31 Q8 30 7 34" strokeWidth="1.4" opacity="0.7" />
+      <path d="M29 31 Q32 30 33 34" strokeWidth="1.4" opacity="0.7" />
     </svg>
   );
 }
