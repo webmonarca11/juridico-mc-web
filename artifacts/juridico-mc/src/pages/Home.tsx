@@ -4,6 +4,51 @@ import { FaFacebook, FaWhatsapp } from "react-icons/fa";
 import { Scale, Shield, FileText, Building, Landmark, NotebookPen, Plane, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
+function OwlLogo({ className = "" }: { className?: string }) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 64 64"
+      className={className}
+      aria-label="Logotipo búho Jurídico MC y Asociados"
+      role="img"
+      fill="currentColor"
+    >
+      {/* Body */}
+      <ellipse cx="32" cy="40" rx="16" ry="18" opacity="0.15" />
+      {/* Wings */}
+      <path d="M16 38 C8 34 6 44 12 48 C16 50 20 46 20 42 Z" />
+      <path d="M48 38 C56 34 58 44 52 48 C48 50 44 46 44 42 Z" />
+      {/* Body feathers */}
+      <ellipse cx="32" cy="42" rx="13" ry="15" />
+      {/* Chest pattern */}
+      <ellipse cx="32" cy="46" rx="7" ry="9" opacity="0.35" fill="none" stroke="currentColor" strokeWidth="1" />
+      {/* Head */}
+      <ellipse cx="32" cy="24" rx="12" ry="11" />
+      {/* Ear tufts */}
+      <path d="M22 14 L19 7 L24 13 Z" />
+      <path d="M42 14 L45 7 L40 13 Z" />
+      {/* Face disk */}
+      <ellipse cx="32" cy="25" rx="9" ry="8" opacity="0.2" fill="none" stroke="currentColor" strokeWidth="1.2" />
+      {/* Left eye */}
+      <circle cx="26" cy="23" r="4.5" fill="#0a0a0a" />
+      <circle cx="26" cy="23" r="3" fill="currentColor" opacity="0.9" />
+      <circle cx="25" cy="22" r="1" fill="#0a0a0a" />
+      <circle cx="27.5" cy="21.5" r="0.6" fill="white" opacity="0.7" />
+      {/* Right eye */}
+      <circle cx="38" cy="23" r="4.5" fill="#0a0a0a" />
+      <circle cx="38" cy="23" r="3" fill="currentColor" opacity="0.9" />
+      <circle cx="37" cy="22" r="1" fill="#0a0a0a" />
+      <circle cx="39.5" cy="21.5" r="0.6" fill="white" opacity="0.7" />
+      {/* Beak */}
+      <path d="M30 27 L32 31 L34 27 Q32 25 30 27 Z" fill="#0a0a0a" opacity="0.8" />
+      {/* Talons */}
+      <path d="M24 56 L22 60 M26 57 L25 61 M28 57 L28 61" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" fill="none" />
+      <path d="M40 56 L42 60 M38 57 L39 61 M36 57 L36 61" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" fill="none" />
+    </svg>
+  );
+}
+
 const services = [
   {
     icon: <Scale className="w-8 h-8" />,
@@ -87,7 +132,7 @@ export default function Home() {
       >
         <div className="container mx-auto px-6 h-24 flex items-center justify-between">
           <div className="flex items-center gap-4">
-            <Scale className="w-8 h-8 text-primary" />
+            <OwlLogo className="w-10 h-10 text-primary" />
             <span className="font-serif text-2xl font-bold tracking-wider">
               JURÍDICO MC <span className="text-primary font-serif">& ASOCIADOS</span>
             </span>
