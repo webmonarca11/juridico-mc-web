@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "msIbytOkPygMewlyKttwL"
+uri = "file://artifacts/juridico-mc/public/hero-bg.jpg"
+type = "image"
+title = "dark law library background with elegant details"
