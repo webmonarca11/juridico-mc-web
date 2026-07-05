@@ -8,36 +8,28 @@ function OwlLogo({ className = "" }: { className?: string }) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 40 58"
+      viewBox="0 0 44 60"
       className={className}
       aria-label="Logotipo búho Jurídico MC y Asociados"
       role="img"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.8"
-      strokeLinecap="square"
-      strokeLinejoin="miter"
+      fill="currentColor"
     >
-      {/* Left ear tuft */}
-      <polyline points="14,12 11,4 17,11" />
-      {/* Right ear tuft */}
-      <polyline points="26,12 29,4 23,11" />
-      {/* Head — angular hexagon, no curves */}
-      <polygon points="12,12 10,18 13,23 27,23 30,18 28,12" />
-      {/* Left eye — diamond */}
-      <polygon points="15,15 17,13 19,15 17,17" />
-      {/* Right eye — diamond */}
-      <polygon points="21,15 23,13 25,15 23,17" />
-      {/* Beak */}
-      <polyline points="19,20 20,23 21,20" />
-      {/* Body with wings folded — shield/coat-of-arms shape */}
-      <polygon points="10,22 6,30 8,40 14,48 20,51 26,48 32,40 34,30 30,22" />
-      {/* Inner wing fold line left */}
-      <polyline points="10,28 14,26 13,40" />
-      {/* Inner wing fold line right */}
-      <polyline points="30,28 26,26 27,40" />
+      {/* Left ear tuft — small */}
+      <polygon points="15,10 13,4 18,10" />
+      {/* Right ear tuft — small */}
+      <polygon points="29,10 31,4 26,10" />
+      {/* Head — larger, angular hexagon */}
+      <polygon points="9,10 7,18 10,26 22,26 34,26 37,18 35,10" />
+      {/* Body — shield shape */}
+      <polygon points="10,25 6,33 8,43 15,51 22,54 29,51 36,43 38,33 34,25" />
       {/* Tail */}
-      <polygon points="16,51 20,57 24,51" />
+      <polygon points="17,54 22,60 27,54" />
+      {/* Left eye cutout */}
+      <polygon points="14,16 17,13 20,16 17,19" fill="#0a0a0a" />
+      {/* Right eye cutout */}
+      <polygon points="24,16 27,13 30,16 27,19" fill="#0a0a0a" />
+      {/* Beak cutout */}
+      <polygon points="20,22 22,26 24,22" fill="#0a0a0a" />
     </svg>
   );
 }
