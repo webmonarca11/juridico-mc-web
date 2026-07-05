@@ -8,28 +8,22 @@ function OwlLogo({ className = "" }: { className?: string }) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 44 60"
+      viewBox="0 0 44 62"
       className={className}
       aria-label="Logotipo búho Jurídico MC y Asociados"
       role="img"
       fill="currentColor"
     >
-      {/* Left ear tuft — small */}
-      <polygon points="15,10 13,4 18,10" />
-      {/* Right ear tuft — small */}
-      <polygon points="29,10 31,4 26,10" />
-      {/* Head — larger, angular hexagon */}
-      <polygon points="9,10 7,18 10,26 22,26 34,26 37,18 35,10" />
-      {/* Body — shield shape */}
-      <polygon points="10,25 6,33 8,43 15,51 22,54 29,51 36,43 38,33 34,25" />
+      {/* Left ear tuft — small, tight */}
+      <polygon points="14,10 12,3 18,9" />
+      {/* Right ear tuft — small, tight */}
+      <polygon points="30,10 32,3 26,9" />
+      {/* Head — domed: peak at top center, sides arc out, no flat top */}
+      <polygon points="22,5 15,8 8,15 8,23 12,28 32,28 36,23 36,15 29,8" />
+      {/* Body — shield, seamlessly connected */}
+      <polygon points="12,27 7,35 9,45 16,53 22,56 28,53 35,45 37,35 32,27" />
       {/* Tail */}
-      <polygon points="17,54 22,60 27,54" />
-      {/* Left eye cutout */}
-      <polygon points="14,16 17,13 20,16 17,19" fill="#0a0a0a" />
-      {/* Right eye cutout */}
-      <polygon points="24,16 27,13 30,16 27,19" fill="#0a0a0a" />
-      {/* Beak cutout */}
-      <polygon points="20,22 22,26 24,22" fill="#0a0a0a" />
+      <polygon points="18,56 22,62 26,56" />
     </svg>
   );
 }
