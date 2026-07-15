@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { FaFacebook, FaWhatsapp } from "react-icons/fa";
-import { Scale, Shield, FileText, Building, Landmark, NotebookPen, Plane, Menu, X } from "lucide-react";
+import { Scale, Shield, FileText, Building, Landmark, NotebookPen, Plane, Menu, X, Receipt, HeartPulse, Lightbulb } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 function OwlLogo({ className = "" }: { className?: string }) {
@@ -63,6 +63,21 @@ const services = [
     icon: <Plane className="w-8 h-8" />,
     title: "Trámites Migratorios",
     description: "Visas, residencia, naturalización y asesoría migratoria."
+  },
+  {
+    icon: <Receipt className="w-8 h-8" />,
+    title: "Derecho Fiscal",
+    description: "Defensa fiscal, recursos administrativos, litigios ante el SAT y TFJA."
+  },
+  {
+    icon: <HeartPulse className="w-8 h-8" />,
+    title: "Derecho Sanitario",
+    description: "Cumplimiento regulatorio, permisos sanitarios y litigios en materia de salud."
+  },
+  {
+    icon: <Lightbulb className="w-8 h-8" />,
+    title: "Propiedad Industrial e Intelectual",
+    description: "Patentes, marcas, derechos de autor y protección de activos intangibles."
   }
 ];
 
